@@ -1,0 +1,32 @@
+{
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "joi": "^18.1.2"
+  },
+  "name": "week-6-todo-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beawillis/Week-6-todo-api.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/beawillis/Week-6-todo-api/issues"
+  },
+  "homepage": "https://github.com/beawillis/Week-6-todo-api#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
